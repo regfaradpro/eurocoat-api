@@ -7,8 +7,8 @@ async function bootstrap() {
   app.enableCors({
     origin: [
       'http://localhost:4200',
-      'https://TON-FRONTEND.vercel.app'
-    ],
+      'https://eurocoat-front.vercel.app'
+    ]
   });
 
 
