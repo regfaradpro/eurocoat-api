@@ -1,0 +1,14 @@
+<h1>Nos Réalisations</h1>
+
+<div *ngIf="videos && videos.length > 0; else loading">
+  <div style="display:grid; grid-template-columns: repeat(3, 1fr); gap:20px;">
+    <div *ngFor="let video of videos">
+      <video [src]="getVideoUrl(video.public_id)" controls autoplay muted playsinline width="100%">
+      </video>
+    </div>
+  </div>
+</div>
+
+<ng-template #loading>
+  <p>Chargement des vidéos...</p>
+</ng-template>
